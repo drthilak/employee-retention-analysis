@@ -1,0 +1,15 @@
+# Local survey files and working documents
+data/
+private/
+*.csv
+*.xls*
+*.sav
+*.doc*
+*.pdf
+*.ppt*
+*.ipynb
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+outputs/
