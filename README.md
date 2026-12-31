@@ -4,6 +4,10 @@
 
 I used SPSS to explore the survey and Python to compare three classifiers. The survey covered working conditions, career development, job satisfaction and employees’ experiences of leaving a company.
 
+## Project documents
+
+[Final report (PDF)](Employee-Retention-Final-Report.pdf) · [PowerPoint slides](Employee-Retention-Presentation.pptx) · [Research poster (A3 PDF)](Employee-Retention-Poster.pdf)
+
 ## Results from the study
 
 | Model or comparison | Correct | Accuracy |
